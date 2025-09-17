@@ -22,7 +22,7 @@ const MessageSchema = new mongoose.Schema({ text: String });
 const Message = mongoose.model("Message", MessageSchema);
 
 // Routes
-app.get("/", (req, res) => res.send("Hello from MERN backend!"));
+app.get("/api", (req, res) => res.send("Hello from MERN backend!"));
 
 app.get("/messages", async (req, res) => {
   const messages = await Message.find();
